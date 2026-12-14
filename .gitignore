@@ -1,0 +1,9 @@
+.dart_tool/
+build/
+*.g.dart
+.env
+.DS_Store
+.claude/settings.local.json
+
+# Gemini API anahtarı
+.gemini_key

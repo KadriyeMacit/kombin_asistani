@@ -1,0 +1,406 @@
+
+===== Sürümler (23:15:44)
+/Users/kadriyemacit/development/flutter/bin/flutter
+/Users/kadriyemacit/development/flutter/bin/dart
+
+┌─────────────────────────────────────────────────────────┐
+│ A new version of Flutter is available!                  │
+│                                                         │
+│ To update to the latest version, run "flutter upgrade". │
+└─────────────────────────────────────────────────────────┘
+Flutter 3.47.7 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision abaf9c5237 (9 weeks ago) • 2026-10-08 09:51:21 -0700
+Engine • hash d8a2d6c768c334d53e16277f837970ffa1e2de81 (revision deb287481e) (2 months ago) • 2026-10-07 17:09:12.000Z
+Tools • Dart 3.13.5 • DevTools 2.60.0
+Dart SDK version: 3.13.5 (stable) (Tue Sep 29 01:00:52 2026 -0700) on "macos_arm64"
+
+===== setup.sh (23:16:04)
+== 1/4 Paylaşılan şemalar ==
+Resolving dependencies...
+Downloading packages...
++ _fe_analyzer_shared 111.0.0
++ analyzer 14.7.0
++ args 2.7.0
++ async 2.13.1
++ boolean_selector 2.1.2
++ build 4.0.11 (5.0.0 available)
++ build_config 1.3.3 (1.4.0 available)
++ build_daemon 4.1.7
++ build_runner 2.16.2 (2.17.1 available)
++ built_collection 5.1.2 (6.0.0 available)
++ built_value 8.13.1
++ characters 1.4.1
++ checked_yaml 2.0.4
++ clock 1.1.3
++ code_builder 4.13.0
++ collection 1.19.1
++ convert 3.1.2
++ crypto 3.0.8
++ dart_style 3.1.14
++ decimal 3.2.7
++ email_validator 3.0.0
++ file 7.0.1
++ fixnum 1.1.1
++ glob 2.2.0
++ graphs 2.3.2
++ http 1.7.0
++ http_multi_server 3.2.3
++ http_parser 4.1.3
++ intl 0.20.3
++ io 1.1.0
++ json_annotation 4.12.0
++ json_schema_builder 0.1.7
++ logging 1.3.0
++ matcher 0.12.20
++ meta 1.19.0
++ mime 2.1.0
++ package_config 3.0.0
++ path 1.9.1
++ pool 1.5.3
++ pub_semver 2.2.1
++ pubspec_parse 1.7.0
++ rational 2.3.0
++ schemantic 1.0.0
++ schemantic_builder 1.0.0
++ shelf 1.4.3
++ shelf_web_socket 3.0.0
++ source_gen 4.3.1
++ source_span 1.10.2
++ stack_trace 1.12.2
++ stream_channel 2.1.4
++ stream_transform 2.1.2
++ string_scanner 1.4.1
++ term_glyph 1.2.2
++ test_api 0.7.16
++ typed_data 1.4.0
++ watcher 1.2.1
++ web 1.1.2
++ web_socket 1.0.1
++ web_socket_channel 3.0.3
++ yaml 3.1.4
+Changed 60 dependencies!
+4 packages have newer versions incompatible with dependency constraints.
+Try `dart pub outdated` for more information.
+  compiling builders/aot
+  18s compiling builders/aot
+W These options have been removed and were ignored: --delete-conflicting-outputs
+  0s schemantic_builder:schemantic on 1 input; lib/kombin_shared.dart
+  1s schemantic_builder:schemantic on 1 input: 1 output
+  0s source_gen:combining_builder on 1 input; lib/kombin_shared.dart
+  0s source_gen:combining_builder on 1 input: 1 output
+  Built with build_runner/aot in 19s; wrote 2 outputs.
+== 2/4 Genkit sunucusu ==
+Resolving dependencies...
+Downloading packages...
++ _fe_analyzer_shared 111.0.0
++ analyzer 14.7.0
++ args 2.7.0
++ async 2.13.1
++ boolean_selector 2.1.2
++ build 4.0.11 (5.0.0 available)
++ build_config 1.3.3 (1.4.0 available)
++ build_daemon 4.1.7
++ build_runner 2.16.2 (2.17.1 available)
++ built_collection 5.1.2 (6.0.0 available)
++ built_value 8.13.1
++ characters 1.4.1
++ checked_yaml 2.0.4
++ clock 1.1.3
++ code_builder 4.13.0
++ collection 1.19.1
++ convert 3.1.2
++ crypto 3.0.8
++ dart_style 3.1.14
++ decimal 3.2.7
++ dotprompt 2.0.1
++ email_validator 3.0.0
++ file 7.0.1
++ fixnum 1.1.1
++ genkit 1.0.3
++ genkit_google_genai 1.2.0
++ glob 2.2.0
++ graphs 2.3.2
++ handlebars_dart 1.0.0
++ http 1.7.0
++ http_multi_server 3.2.3
++ http_parser 4.1.3
++ intl 0.20.3
++ io 1.1.0
++ json_annotation 4.12.0
++ json_schema_builder 0.1.7
++ kombin_shared 0.1.0 from path ../shared
++ logging 1.3.0
++ matcher 0.12.20
++ meta 1.19.0
++ mime 2.1.0
++ package_config 3.0.0
++ path 1.9.1
++ pool 1.5.3
++ pub_semver 2.2.1
++ pubspec_parse 1.7.0
++ rational 2.3.0
++ schemantic 1.0.0
++ schemantic_builder 1.0.0
++ shelf 1.4.3
++ shelf_web_socket 3.0.0
++ source_gen 4.3.1
++ source_span 1.10.2
++ stack_trace 1.12.2
++ stream_channel 2.1.4
++ stream_transform 2.1.2
++ string_scanner 1.4.1
++ term_glyph 1.2.2
++ test_api 0.7.16
++ typed_data 1.4.0
++ watcher 1.2.1
++ web 1.1.2
++ web_socket 1.0.1
++ web_socket_channel 3.0.3
++ yaml 3.1.4
+Changed 65 dependencies!
+4 packages have newer versions incompatible with dependency constraints.
+Try `dart pub outdated` for more information.
+  compiling builders/aot
+  20s compiling builders/aot
+W These options have been removed and were ignored: --delete-conflicting-outputs
+  0s schemantic_builder:schemantic on 2 inputs; bin/main.dart
+  1s schemantic_builder:schemantic on 2 inputs: 1 output, 1 no-op
+  0s source_gen:combining_builder on 2 inputs; bin/main.dart
+  0s source_gen:combining_builder on 2 inputs: 1 no-op; lib/tools.dart
+  0s source_gen:combining_builder on 2 inputs: 1 output, 1 no-op
+  Built with build_runner/aot in 22s; wrote 2 outputs.
+== 3/4 Flutter uygulaması ==
+Developer identity "Apple Development: Kadriye Macit (3XARJ2XM82)" selected for iOS code signing
+Recreating project ....
+  ios/Runner.xcworkspace/contents.xcworkspacedata (created)
+  ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist (created)
+  ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings (created)
+  ios/RunnerTests/RunnerTests.swift (created)
+  ios/Runner/Info.plist (created)
+  ios/Runner/Runner-Bridging-Header.h (created)
+  ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png (created)
+  ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md (created)
+  ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json (created)
+  ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png (created)
+  ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png (created)
+  ios/Runner/Base.lproj/LaunchScreen.storyboard (created)
+  ios/Runner/Base.lproj/Main.storyboard (created)
+  ios/Runner/AppDelegate.swift (created)
+  ios/Runner/SceneDelegate.swift (created)
+  ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata (created)
+  ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist (created)
+  ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings (created)
+  ios/Runner.xcodeproj/project.pbxproj (created)
+  ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme (created)
+  ios/Flutter/Debug.xcconfig (created)
+  ios/Flutter/Release.xcconfig (created)
+  ios/Flutter/AppFrameworkInfo.plist (created)
+  ios/.gitignore (created)
+  kombin_asistani.iml (created)
+  .gitignore (created)
+  android/app/src/profile/AndroidManifest.xml (created)
+  android/app/src/main/res/mipmap-mdpi/ic_launcher.png (created)
+  android/app/src/main/res/mipmap-hdpi/ic_launcher.png (created)
+  android/app/src/main/res/drawable/launch_background.xml (created)
+  android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png (created)
+  android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png (created)
+  android/app/src/main/res/values-night/styles.xml (created)
+  android/app/src/main/res/values/styles.xml (created)
+  android/app/src/main/res/drawable-v21/launch_background.xml (created)
+  android/app/src/main/res/mipmap-xhdpi/ic_launcher.png (created)
+  android/app/src/main/AndroidManifest.xml (created)
+  android/app/src/debug/AndroidManifest.xml (created)
+  android/settings.gradle.kts (created)
+  android/gradle/wrapper/gradle-wrapper.properties (created)
+  android/gradle.properties (created)
+  android/.gitignore (created)
+  android/build.gradle.kts (created)
+  android/app/build.gradle.kts (created)
+  android/app/src/main/kotlin/com/kadriyemacit/kombin_asistani/MainActivity.kt (created)
+  android/kombin_asistani_android.iml (created)
+  pubspec.yaml (created)
+  README.md (created)
+  analysis_options.yaml (created)
+  .idea/runConfigurations/main_dart.xml (created)
+  .idea/libraries/Dart_SDK.xml (created)
+  .idea/libraries/KotlinJavaRuntime.xml (created)
+  .idea/modules.xml (created)
+  .idea/workspace.xml (created)
+Resolving dependencies...
+Downloading packages...
+Got dependencies.
+Wrote 73 files.
+
+All done!
+You can find general documentation for Flutter at: https://docs.flutter.dev/
+Detailed API documentation is available at: https://api.flutter.dev/
+If you prefer video documentation, consider: https://www.youtube.com/c/flutterdev
+
+In order to run your application, type:
+
+  $ flutter run
+
+Your application code is in ./lib/main.dart.
+
+Resolving dependencies...
+Downloading packages...
++ _flutterfire_internals 1.4.0
++ args 2.7.0
++ cross_file 0.3.5+5 (0.4.0 available)
++ crypto 3.0.8
+  cupertino_icons 1.0.9 (2.0.0 available)
++ decimal 3.2.7
++ dotprompt 2.0.1
++ email_validator 3.0.0
++ file_selector_linux 0.9.4+1
++ file_selector_macos 0.9.5+2
++ file_selector_platform_interface 2.7.0
++ file_selector_windows 0.9.3+6
++ firebase_ai 5.2.0
++ firebase_app_check 0.5.2
++ firebase_app_check_platform_interface 0.5.2+4
++ firebase_app_check_web 0.3.2+4
++ firebase_auth 7.1.0
++ firebase_auth_platform_interface 9.2.0
++ firebase_auth_web 6.4.0
++ firebase_core 5.2.0
++ firebase_core_platform_interface 8.2.0
++ firebase_core_web 4.2.0
++ firebase_remote_config 7.1.0
++ firebase_remote_config_platform_interface 3.1.0
++ firebase_remote_config_web 1.11.0
++ flutter_plugin_android_lifecycle 2.0.35
++ flutter_web_plugins 0.0.0 from sdk flutter
++ genkit 1.0.3
++ handlebars_dart 1.0.0
++ http 1.7.0
++ http_parser 4.1.3
++ image_picker 1.2.4
++ image_picker_android 0.8.13+25
++ image_picker_for_web 3.1.1
++ image_picker_ios 0.8.13+16
++ image_picker_linux 0.2.2
++ image_picker_macos 0.2.2+1
++ image_picker_platform_interface 2.11.2
++ image_picker_windows 0.2.2
++ intl 0.20.3
++ json_schema_builder 0.1.7
++ logging 1.3.0
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.18.3 (1.19.0 available)
++ mime 2.1.0
++ plugin_platform_interface 2.1.8
++ rational 2.3.0
++ schemantic 1.0.0
+  test_api 0.7.12 (0.7.16 available)
++ typed_data 1.4.0
+  vector_math 2.4.0 (2.4.4 available)
++ web 1.1.2
++ web_socket 1.0.1
++ web_socket_channel 3.0.3
++ yaml 3.1.4
+Changed 50 dependencies!
+6 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Resolving dependencies...
+Downloading packages...
+  cross_file 0.3.5+5 (0.4.0 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
++ kombin_shared 0.1.0 from path ../shared
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.18.3 (1.19.0 available)
+  test_api 0.7.12 (0.7.16 available)
+  vector_math 2.4.0 (2.4.4 available)
+Changed 1 dependency!
+6 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+== 4/4 Firebase ==
+Kurulum bitti. Sırada elle yapılacaklar var:
+
+  cd app
+  flutterfire configure        # lib/firebase_options.dart üretir
+  flutter analyze
+
+Ardından README.md içindeki "Firebase konsolu" adımlarını tamamla.
+setup.sh çıkış kodu: 0
+
+===== dart analyze: shared (23:17:07)
+Analyzing shared...
+No issues found!
+
+===== dart analyze: server (23:17:08)
+Analyzing server...
+No issues found!
+
+===== flutter analyze: app (23:17:09)
+Analyzing app...                                                
+
+   info • Use the null-aware marker '?' rather than a null check via an 'if'. Try using '?' • lib/genkit/stil_service.dart:34:9 • use_null_aware_elements
+   info • Use the null-aware marker '?' rather than a null check via an 'if'. Try using '?' • lib/genkit/stil_service.dart:35:9 • use_null_aware_elements
+  error • The named parameter 'androidProvider' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'androidProvider' • lib/main.dart:34:5 • undefined_named_parameter
+  error • The named parameter 'appleProvider' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'appleProvider' • lib/main.dart:36:5 • undefined_named_parameter
+
+4 issues found. (ran in 6.1s)
+
+===== flutter build apk --debug (Kotlin dahil) (23:17:16)
+Running Gradle task 'assembleDebug'...                          
+Checking the license for package Android SDK Build-Tools 36 in /Users/kadriyemacit/Library/Android/sdk/licenses
+License for package Android SDK Build-Tools 36 accepted.
+Preparing "Install Android SDK Build-Tools 36 v.36.0.0".
+"Install Android SDK Build-Tools 36 v.36.0.0" ready.
+Installing Android SDK Build-Tools 36 in /Users/kadriyemacit/Library/Android/sdk/build-tools/36.0.0
+"Install Android SDK Build-Tools 36 v.36.0.0" complete.
+"Install Android SDK Build-Tools 36 v.36.0.0" finished.
+[=========                              ] 25%                                   
+e: file:///Users/kadriyemacit/StudioProjects/kombin_asistani/app/android/app/src/main/kotlin/com/kadriyemacit/kombin_asistani/MainActivity.kt:60:9 Overload resolution ambiguity between candidates:
+class OnDeviceModelStatus : Any
+class OnDeviceModelStatus : Any
+e: file:///Users/kadriyemacit/StudioProjects/kombin_asistani/app/android/app/src/main/kotlin/com/kadriyemacit/kombin_asistani/MainActivity.kt:60:29 Unresolved reference 'AVAILABLE'.
+e: file:///Users/kadriyemacit/StudioProjects/kombin_asistani/app/android/app/src/main/kotlin/com/kadriyemacit/kombin_asistani/MainActivity.kt:61:9 Overload resolution ambiguity between candidates:
+class OnDeviceModelStatus : Any
+class OnDeviceModelStatus : Any
+e: file:///Users/kadriyemacit/StudioProjects/kombin_asistani/app/android/app/src/main/kotlin/com/kadriyemacit/kombin_asistani/MainActivity.kt:61:29 Unresolved reference 'DOWNLOADABLE'.
+e: file:///Users/kadriyemacit/StudioProjects/kombin_asistani/app/android/app/src/main/kotlin/com/kadriyemacit/kombin_asistani/MainActivity.kt:62:9 Overload resolution ambiguity between candidates:
+class OnDeviceModelStatus : Any
+class OnDeviceModelStatus : Any
+e: file:///Users/kadriyemacit/StudioProjects/kombin_asistani/app/android/app/src/main/kotlin/com/kadriyemacit/kombin_asistani/MainActivity.kt:62:29 Unresolved reference 'DOWNLOADING'.
+e: file:///Users/kadriyemacit/StudioProjects/kombin_asistani/app/android/app/src/main/kotlin/com/kadriyemacit/kombin_asistani/MainActivity.kt:69:22 Overload resolution ambiguity between candidates:
+class DownloadFailed : DownloadStatus
+class DownloadFailed : DownloadStatus
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 15m 53s
+[=========                              ] 25%                                   
+Running Gradle task 'assembleDebug'...                            954.6s
+Gradle task assembleDebug failed with exit code 1
+build çıkış kodu: 1
+
+===== BİTTİ (23:33:12)

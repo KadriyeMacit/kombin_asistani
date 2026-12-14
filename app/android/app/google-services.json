@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "395443603033",
+    "project_id": "kombin-asistani-devfest",
+    "storage_bucket": "kombin-asistani-devfest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:395443603033:android:fce879b0a3d754eeb39348",
+        "android_client_info": {
+          "package_name": "com.kadriyemacit.kombin_asistani"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDy64n6gSsiImSkQf_WF_QuHMjHEZoaY4k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

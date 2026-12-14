@@ -1,0 +1,71 @@
+
+===== Sürümler (23:13:34)
+flutter not found
+/opt/homebrew/bin/dart
+/Users/kadriyemacit/StudioProjects/kombin_asistani/derle_ve_kontrol_et.command:11: command not found: flutter
+
+===== setup.sh (23:13:34)
+/Users/kadriyemacit/StudioProjects/kombin_asistani/derle_ve_kontrol_et.command:14: permission denied: ./setup.sh
+setup.sh çıkış kodu: 126
+
+===== firebase_options.dart yok: analiz için geçici dosya yazılıyor (23:13:34)
+
+===== dart analyze: shared (23:13:34)
+Analyzing shared...
+
+  error - lib/kombin_shared.dart:8:8 - Target of URI doesn't exist: 'package:schemantic/schemantic.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - lib/kombin_shared.dart:10:6 - Target of URI hasn't been generated: 'file:///Users/kadriyemacit/StudioProjects/kombin_asistani/shared/lib/kombin_shared.g.dart'. Try running the generator that will generate the file referenced by the URI. - uri_has_not_been_generated
+  error - lib/kombin_shared.dart:13:1 - Undefined name 'Schema' used as an annotation. Try defining the name or importing it from another library. - undefined_annotation
+  error - lib/kombin_shared.dart:23:1 - Undefined name 'Schema' used as an annotation. Try defining the name or importing it from another library. - undefined_annotation
+  error - lib/kombin_shared.dart:33:1 - Undefined name 'Schema' used as an annotation. Try defining the name or importing it from another library. - undefined_annotation
+
+5 issues found.
+
+===== dart analyze: server (23:13:35)
+Analyzing server...
+
+  error - bin/main.dart:3:8 - Target of URI doesn't exist: 'package:genkit/genkit.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - bin/main.dart:4:8 - Target of URI doesn't exist: 'package:genkit/io.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - bin/main.dart:5:8 - Target of URI doesn't exist: 'package:genkit_google_genai/genkit_google_genai.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - bin/main.dart:6:8 - Target of URI doesn't exist: 'package:kombin_server/tools.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - bin/main.dart:7:8 - Target of URI doesn't exist: 'package:kombin_shared/kombin_shared.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - bin/main.dart:8:8 - Target of URI doesn't exist: 'package:logging/logging.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - bin/main.dart:15:39 - Undefined class 'RequestData'. Try changing the name to the name of an existing class, or creating a class with the name 'RequestData'. - undefined_class
+  error - bin/main.dart:19:11 - The function 'GenkitException' isn't defined. Try importing the library that defines 'GenkitException', correcting the name to the name of an existing function, or defining a function named 'GenkitException'. - undefined_function
+  error - bin/main.dart:19:51 - Undefined name 'StatusCode'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - bin/main.dart:26:14 - The function 'Genkit' isn't defined. Try importing the library that defines 'Genkit', correcting the name to the name of an existing function, or defining a function named 'Genkit'. - undefined_function
+  error - bin/main.dart:26:31 - The function 'googleAI' isn't defined. Try importing the library that defines 'googleAI', correcting the name to the name of an existing function, or defining a function named 'googleAI'. - undefined_function
+  error - bin/main.dart:28:3 - The function 'registerTools' isn't defined. Try importing the library that defines 'registerTools', correcting the name to the name of an existing function, or defining a function named 'registerTools'. - undefined_function
+  error - bin/main.dart:32:18 - Undefined name 'StilIstegi'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - bin/main.dart:33:19 - Undefined name 'Kombin'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - bin/main.dart:36:16 - Undefined name 'googleAI'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - bin/main.dart:56:23 - Undefined name 'Kombin'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - bin/main.dart:57:15 - The function 'retry' isn't defined. Try importing the library that defines 'retry', correcting the name to the name of an existing function, or defining a function named 'retry'. - undefined_function
+  error - bin/main.dart:62:15 - The function 'GenkitException' isn't defined. Try importing the library that defines 'GenkitException', correcting the name to the name of an existing function, or defining a function named 'GenkitException'. - undefined_function
+  error - bin/main.dart:64:19 - Undefined name 'StatusCode'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - bin/main.dart:71:3 - Undefined name 'Logger'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - bin/main.dart:73:18 - The function 'GenkitRouter' isn't defined. Try importing the library that defines 'GenkitRouter', correcting the name to the name of an existing function, or defining a function named 'GenkitRouter'. - undefined_function
+  error - lib/tools.dart:1:8 - Target of URI doesn't exist: 'package:genkit/genkit.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - lib/tools.dart:2:8 - Target of URI doesn't exist: 'package:schemantic/schemantic.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - lib/tools.dart:4:6 - Target of URI hasn't been generated: 'file:///Users/kadriyemacit/StudioProjects/kombin_asistani/server/lib/tools.g.dart'. Try running the generator that will generate the file referenced by the URI. - uri_has_not_been_generated
+  error - lib/tools.dart:6:1 - Undefined name 'Schema' used as an annotation. Try defining the name or importing it from another library. - undefined_annotation
+  error - lib/tools.dart:11:1 - Undefined name 'Schema' used as an annotation. Try defining the name or importing it from another library. - undefined_annotation
+  error - lib/tools.dart:59:20 - Undefined class 'Genkit'. Try changing the name to the name of an existing class, or creating a class with the name 'Genkit'. - undefined_class
+  error - lib/tools.dart:63:18 - Undefined name 'SehirInput'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib/tools.dart:64:19 - Expected an identifier. - missing_identifier
+  error - lib/tools.dart:67:14 - Expected an identifier. - missing_identifier
+  error - lib/tools.dart:76:18 - Undefined name 'KatalogInput'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib/tools.dart:77:19 - Expected an identifier. - missing_identifier
+  error - lib/tools.dart:83:33 - Expected an identifier. - missing_identifier
+  error - lib/tools.dart:84:14 - Expected an identifier. - missing_identifier
+
+34 issues found.
+
+===== flutter analyze: app (23:13:37)
+/Users/kadriyemacit/StudioProjects/kombin_asistani/derle_ve_kontrol_et.command:35: command not found: flutter
+
+===== flutter build apk --debug (Kotlin dahil) (23:13:37)
+/Users/kadriyemacit/StudioProjects/kombin_asistani/derle_ve_kontrol_et.command:37: command not found: flutter
+build çıkış kodu: 127
+
+===== BİTTİ (23:13:37)
